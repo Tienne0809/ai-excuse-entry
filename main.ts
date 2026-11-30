@@ -1,3 +1,4 @@
+// AI excuse generator — one clean alibi, delivered straight to /output/entry.txt
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
